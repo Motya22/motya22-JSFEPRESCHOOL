@@ -57,5 +57,84 @@ body {
   padding: 0 20px;
 }
 /* HEADER------------------------------------------------------------------------*/
-
+.header {
+}
+.header__container {
+  min-height: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: url(./assets/img/header-bg.jpg);
+  background-position: center 0;
+  background-repeat: no-repeat;
+}
+.header__logo {
+  height: 40px;
+  width: 50px;
+}
+.icon-logo {
+  max-width: 100%;
+  max-height: 100%;
+  fill: var(--colorWhite);
+  transition: fill 0.3s ease 0s;
+}
+.icon-logo:hover {
+  fill: var(--colorGold);
+}
+.header__menu {
+  margin-left: auto;
+}
+.menu {
+  padding: 5px 0;
+}
+.menu__list {
+  display: flex;
+  align-items: center;
+}
+.menu__item {
+}
+.menu__item:not(:last-child) {
+  margin-right: 30px;
+}
+.menu__link {
+  line-height: calc(50 / 20 * 100%);
+  color: inherit;
+  position: relative;
+  transition: color 0.3s ease 0s;
+}
+.menu__link::after {
+  content: "";
+  height: 1px;
+  width: 0%;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  background-color: var(--colorGold);
+  transition: all 0.3s ease 0s;
+}
+.menu__link:hover {
+  color: var(--colorGold);
+}
+.menu__link:hover.menu__link::after {
+  width: 100%;
+  left: 0;
+}
+.header__language {
+  margin-left: 31px;
+}
+.language {
+}
+.language__item {
+  font-weight: 700;
+  line-height: calc(50 / 20 * 100%);
+}
+.language__item:hover {
+  cursor: pointer;
+  color: var(--colorGold);
+}
+.language__item.active {
+  color: var(--colorGold);
+  pointer-events: none;
+  cursor: default;
+}
 /* font-family: 'Merriweather', serif; */
