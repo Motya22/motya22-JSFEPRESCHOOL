@@ -221,6 +221,8 @@ input, textarea, button {
 }
 .main__portfolio {
 }
+.main__video {
+}
 /* HERO--------------------------------------------------------------------------*/
 .hero {
 }
@@ -322,4 +324,31 @@ input, textarea, button {
 .item-portfolio {
   display: block;
   padding: 0 0 125%;
+}
+/* VIDEO------------------------------------------------------------------------*/
+.video {
+  padding: 100px 0 0;
+}
+.video__title {
+  margin: 0 auto 60px;
+}
+.video__player {
+  padding: 0 0 50%;
+}
+.video__button {
+  height: 130px;
+  width: 130px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.icon-video-play {
+  max-height: 100%;
+  max-width: 100%;
+  fill: var(--colorWhite);
+  transition: fill 0.3s ease 0s;
+}
+.icon-video-play:hover {
+  fill: var(--colorGold);
 }
