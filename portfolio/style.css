@@ -80,11 +80,42 @@ input, textarea, button {
 }
 .button_dark {
   color: var(--colorGold);
-  background-color: var(--colorBg-dark);
+  background-color: transparent;
   border: 2px solid var(--colorGold);
 }
 .button_dark:hover {
   color: var(--colorWhite);
+}
+/* SECTION-TITLE-----------------------------------------------------------------*/
+.section-title {
+  max-width: 50%;
+  margin: 0 auto;
+  overflow-x: hidden;
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: calc(80 / 40 * 100%);
+  text-align: center;
+  color: var(--colorGold);
+}
+.section-title span {
+  position: relative;
+}
+.section-title span::before,
+.section-title span::after {
+  content: "";
+  height: 2px;
+  width: 274px;
+  background-color: var(--colorGold);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.section-title span::before {
+  right: calc(100% + 20px);
+}
+.section-title span::after {
+  left: calc(100% + 20px);
 }
 /* HEADER------------------------------------------------------------------------*/
 .header {
@@ -112,7 +143,7 @@ input, textarea, button {
   fill: var(--colorGold);
 }
 .header__menu {
-  margin-left: auto;
+  margin: 0 0 0 auto;
 }
 .menu {
   padding: 5px 0;
@@ -124,7 +155,7 @@ input, textarea, button {
 .menu__item {
 }
 .menu__item:not(:last-child) {
-  margin-right: 30px;
+  margin: 0 30px 0 0;
 }
 .menu__link {
   line-height: calc(50 / 20 * 100%);
@@ -150,13 +181,14 @@ input, textarea, button {
   left: 0;
 }
 .header__language {
-  margin-left: 31px;
+  margin: 0 0 0 31px;
 }
 .language {
 }
 .language__item {
   font-weight: 700;
   line-height: calc(50 / 20 * 100%);
+  transition: color 0.3s ease 0s;
 }
 .language__item:hover {
   cursor: pointer;
@@ -171,6 +203,8 @@ input, textarea, button {
 .main {
 }
 .main__hero {
+}
+.main__skills {
 }
 /* HERO--------------------------------------------------------------------------*/
 .hero {
@@ -189,12 +223,58 @@ input, textarea, button {
   font-weight: 700;
   font-size: 60px;
   line-height: calc(120 / 60 * 100%);
-  margin-bottom: 10px;
+  margin: 0 0 10px 0;
 }
 .hero__text {
   line-height: calc(40 / 20 * 100%);
-  margin-bottom: 25px;
+  margin: 0 0 25px 0;
 }
 .hero__button {
   max-width: 220px;
+}
+/* SKILLS------------------------------------------------------------------------*/
+.skills {
+  padding: 100px 0 0;
+}
+.skills__title {
+  margin: 0 auto 60px;
+}
+.skills__row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -20px;
+}
+.skills__column {
+  flex: 0 1 25%;
+  padding: 0 20px;
+}
+.skills__item {
+}
+.item-skills {
+  padding: 0 22px 8px;
+  text-align: center;
+}
+.item-skills:hover .item-skills__icon svg {
+  fill: var(--colorWhite);
+}
+.item-skills__icon {
+  height: 50px;
+  width: 62px;
+  margin: 0 auto 50px;
+}
+.item-skills__icon svg {
+  max-height: 100%;
+  max-width: 100%;
+  fill: var(--colorGold);
+  transition: fill 0.3s ease 0s;
+}
+.icon-skills-01 {
+}
+.item-skills__title {
+  font-weight: 700;
+  line-height: calc(40 / 20 * 100%);
+}
+.item-skills__text {
+  font-size: 18px;
+  line-height: calc(36 / 18 * 100%);
 }
