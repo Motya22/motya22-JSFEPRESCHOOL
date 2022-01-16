@@ -61,8 +61,21 @@ input, textarea, button {
   margin: 0 auto;
   padding: 0 20px;
 }
+/* IBG---------------------------------------------------------------------------*/
+.ibg {
+  position: relative;
+}
+.ibg img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
 /* BUTTONS------------------------------------------------------------------------*/
-.button {
+.button,
+.button_dark {
   min-height: 55px;
   display: flex;
   justify-content: center;
@@ -206,6 +219,8 @@ input, textarea, button {
 }
 .main__skills {
 }
+.main__portfolio {
+}
 /* HERO--------------------------------------------------------------------------*/
 .hero {
 }
@@ -277,4 +292,34 @@ input, textarea, button {
 .item-skills__text {
   font-size: 18px;
   line-height: calc(36 / 18 * 100%);
+}
+/* Portfolio--------------------------------------------------------------------*/
+.portfolio {
+  padding: 100px 0 0;
+}
+.portfolio > *:not(:last-child) {
+  margin: 0 auto 60px;
+}
+.portfolio__title {
+}
+.portfolio__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+.portfolio__button {
+}
+.portfolio__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+.portfolio__column {
+  flex: 0 1 calc((100% - (2 * 25px)) / 3);
+}
+.portfolio__item {
+}
+.item-portfolio {
+  display: block;
+  padding: 0 0 125%;
 }
