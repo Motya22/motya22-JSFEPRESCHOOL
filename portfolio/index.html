@@ -200,7 +200,15 @@
         </div>
       </section>
       <section class="main__contacts contacts">
-        <h2 class="contacts__title">Contact me</h2>
+        <div class="contacts__content">
+          <h2 class="contacts__title">Contact me</h2>
+          <form action="#" class="contacts__form form-contacts">
+            <input required type="email" name="form[]" placeholder="E-mail" class="form-contacts__input">
+            <input type="tel" name="form[]" placeholder="Phone" class="form-contacts__input">
+            <textarea required name="form[]" placeholder="Message" class="form-contacts__textarea"></textarea>
+            <button type="submit" class="form-contacts__button button">Send message</button>
+          </form>
+        </div>
       </section>
     </div>
   </main>

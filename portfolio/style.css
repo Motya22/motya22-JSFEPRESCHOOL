@@ -226,6 +226,8 @@ input, textarea, button {
 }
 .main__price {
 }
+.main__contacts {
+}
 /* HERO--------------------------------------------------------------------------*/
 .hero {
 }
@@ -359,7 +361,7 @@ input, textarea, button {
 }
 /* PRICE------------------------------------------------------------------------*/
 .price {
-  padding: 100px 0 0;
+  padding: 100px 0;
 }
 .price__title {
   margin: 0 auto 60px;
@@ -373,7 +375,7 @@ input, textarea, button {
 }
 .price__item {
 }
-.price__item > *:nth-child(-n + 2):not(last-child) {
+.price__item > *:nth-child(-n + 2):not(:last-child) {
   margin: 0 0 20px;
 }
 .item-price {
@@ -403,4 +405,58 @@ input, textarea, button {
   margin: 0 0 40px;
 }
 .item-price__button {
+}
+/* CONTACTS---------------------------------------------------------------------*/
+.contacts {
+  padding: 60px 0 195px;
+  background: url(./assets/img/contacts-bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.contacts__content {
+  max-width: 450px;
+  margin: 0 0 0 auto;
+}
+.contacts__title {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: calc(80 / 40 * 100%);
+  margin: 0 0 40px;
+  color: var(--colorGold);
+}
+.contacts__form {
+}
+.contacts__form > *:nth-child(-n + 2):not(:last-child) {
+  margin: 0 0 20px;
+}
+.form-contacts {
+}
+.form-contacts > *:not(:last-child) {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid var(--colorGold);
+  padding: 0 20px;
+  line-height: calc(40 / 20 * 100%);
+  color: var(--colorGold);
+}
+.form-contacts > *:not(:last-child)::placeholder {
+  color: var(--colorGold);
+}
+.form-contacts > input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-text-fill-color: #bdae82;
+  transition: background-color 0s ease-in-out 9000s;
+}
+.form-contacts__input {
+  min-height: 50px;
+}
+.form-contacts__textarea {
+  min-height: 100px;
+  resize: none;
+  margin: 0 0 30px;
+}
+.form-contacts__button {
 }
