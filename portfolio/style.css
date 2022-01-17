@@ -50,6 +50,11 @@ body {
   background-color: var(--colorBg-dark);
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+}
+
 input, textarea, button {
   font-family: inherit;
   font-size: inherit;
@@ -215,6 +220,7 @@ input, textarea, button {
 }
 /* MAIN--------------------------------------------------------------------------*/
 .main {
+  flex: 1 1 auto;
 }
 .main__hero {
 }
@@ -459,4 +465,67 @@ input:-webkit-autofill:active {
   margin: 0 0 30px;
 }
 .form-contacts__button {
+}
+/* FOOTER-----------------------------------------------------------------------*/
+.footer {
+}
+.footer__container {
+  min-height: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer__data {
+}
+.footer__data > * {
+  line-height: calc(50 / 20 * 100%);
+}
+.footer__data > *:not(:last-child) {
+  margin: 0 20px 0 0;
+}
+.footer__link {
+  color: inherit;
+  transition: color 0.3s ease 0s;
+}
+.footer__link:hover {
+  color: var(--colorGold);
+}
+.footer__title {
+}
+.footer__title a {
+  color: inherit;
+  transition: color 0.3s ease 0s;
+}
+.footer__title a:hover {
+  color: var(--colorGold);
+}
+.footer__social-list {
+}
+.social-list {
+  display: flex;
+  gap: 20px;
+}
+.social-list__item {
+}
+.social-list__link {
+  display: block;
+  height: 32px;
+  width: 32px;
+}
+.social-list__link svg {
+  max-height: 100%;
+  max-width: 100%;
+  fill: var(--colorWhite);
+  transition: fill 0.3s ease 0s;
+}
+.social-list__link svg:hover {
+  fill: var(--colorGold);
+}
+.icon-social-01 {
+}
+.icon-social-02 {
+}
+.icon-social-03 {
+}
+.icon-social-04 {
 }
