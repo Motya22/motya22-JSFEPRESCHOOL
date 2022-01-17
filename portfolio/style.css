@@ -77,11 +77,12 @@ input, textarea, button {
 .button,
 .button_dark {
   min-height: 55px;
+  min-width: 220px;
   display: flex;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 5px 72px;
+  padding: 5px 40px;
   line-height: calc(40 / 20 * 100%);
   color: var(--colorBg-dark);
   background-color: var(--colorGold);
@@ -223,6 +224,8 @@ input, textarea, button {
 }
 .main__video {
 }
+.main__price {
+}
 /* HERO--------------------------------------------------------------------------*/
 .hero {
 }
@@ -234,6 +237,9 @@ input, textarea, button {
 }
 .hero__content {
   max-width: 488px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
 }
 .hero__title {
   font-family: 'Merriweather', serif;
@@ -247,7 +253,6 @@ input, textarea, button {
   margin: 0 0 25px 0;
 }
 .hero__button {
-  max-width: 220px;
 }
 /* SKILLS------------------------------------------------------------------------*/
 .skills {
@@ -351,4 +356,51 @@ input, textarea, button {
 }
 .icon-video-play:hover {
   fill: var(--colorGold);
+}
+/* PRICE------------------------------------------------------------------------*/
+.price {
+  padding: 100px 0 0;
+}
+.price__title {
+  margin: 0 auto 60px;
+}
+.price__row {
+  display: flex;
+  gap: 25px;
+}
+.price__column {
+  flex: 0 1 calc((100% - (2 * 25px)) / 3);
+}
+.price__item {
+}
+.price__item > *:nth-child(-n + 2):not(last-child) {
+  margin: 0 0 20px;
+}
+.item-price {
+  padding: 43px;
+  border: 3px solid var(--colorGold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.item-price__title {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: calc(56 / 28 * 100%);
+}
+.item-price__cost {
+  display: block;
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: calc(48 / 24 * 100%);
+}
+.item-price__list {
+  font-size: 18px;
+  line-height: calc(36 / 18 * 100%);
+  text-align: center;
+  margin: 0 0 40px;
+}
+.item-price__button {
 }
