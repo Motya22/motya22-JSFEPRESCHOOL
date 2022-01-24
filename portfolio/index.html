@@ -9,41 +9,46 @@
   <title>Portfolio</title>
 </head>
 <body>
-  <header class="header">
-    <div class="header__container container">
-      <a href="/" class="header__logo">
-        <svg class="icon-logo">
-          <use xlink:href="./assets/svg/sprite.svg#logo"></use>
-        </svg>
-      </a>
-      <nav class="header__menu menu">
-        <ul class="menu__list">
-          <li class="menu__item">
-            <a href="#skills" class="menu__link">Skills</a>
-          </li>
-          <li class="menu__item">
-            <a href="#portfolio" class="menu__link">Portfolio</a>
-          </li>
-          <li class="menu__item">
-            <a href="#video" class="menu__link">Video</a>
-          </li>
-          <li class="menu__item">
-            <a href="#price" class="menu__link">Price</a>
-          </li>
-          <li class="menu__item">
-            <a href="#contacts" class="menu__link">Contacts</a>
-          </li>
-        </ul>
-      </nav>
-      <div class="header__language language">
-        <span class="language__item active">en</span> / <span class="language__item">ru</span>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header__container container">
+        <a href="/" class="header__logo">
+          <svg class="icon-logo">
+            <use xlink:href="./assets/svg/sprite.svg#logo"></use>
+          </svg>
+        </a>
+        <nav class="header__menu menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a href="#skills" class="menu__link">Skills</a>
+            </li>
+            <li class="menu__item">
+              <a href="#portfolio" class="menu__link">Portfolio</a>
+            </li>
+            <li class="menu__item">
+              <a href="#video" class="menu__link">Video</a>
+            </li>
+            <li class="menu__item">
+              <a href="#price" class="menu__link">Price</a>
+            </li>
+            <li class="menu__item">
+              <a href="#contacts" class="menu__link">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header__language language">
+          <span class="language__item active">en</span> / <span class="language__item">ru</span>
+        </div>
+        <div class="header__burger burger">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </div>
       </div>
-    </div>
-  </header>
-  <main class="main">
-    <div class="main__container container">
+    </header>
+    <main class="main">
       <section class="main__hero hero">
-        <div class="hero__container">
+        <div class="hero__container container">
           <div class="hero__content">
             <h1 class="hero__title">Alexa Rise</h1>
             <p class="hero__text">Save sincere emotions, romantic feelings and happy moments of life together with professional photographer Alexa Rise</p>
@@ -52,208 +57,218 @@
         </div>
       </section>
       <section id="skills" class="main__skills skills">
-        <h2 class="skills__title section-title"><span>Skills</span></h2>
-        <div class="skills__row">
-          <div class="skills__column">
-            <article class="skills__item item-skills">
-              <div class="item-skills__icon">
-                <svg class="icon-skills-01">
-                  <use xlink:href="./assets/svg/sprite.svg#skills-01"></use>
-                </svg>
-              </div>
-              <h3 class="item-skills__title">Digital photography</h3>
-              <p class="item-skills__text">High-quality photos in the studio and on the nature</p>
-            </article>
-          </div>
-          <div class="skills__column">
-            <article class="skills__item item-skills">
-              <div class="item-skills__icon">
-                <svg class="icon-skills-02">
-                  <use xlink:href="./assets/svg/sprite.svg#skills-02"></use>
-                </svg>
-              </div>
-              <h3 class="item-skills__title">Video shooting</h3>
-              <p class="item-skills__text">Capture your moments so that they always stay with you</p>
-            </article>
-          </div>
-          <div class="skills__column">
-            <article class="skills__item item-skills">
-              <div class="item-skills__icon">
-                <svg class="icon-skills-03">
-                  <use xlink:href="./assets/svg/sprite.svg#skills-03"></use>
-                </svg>
-              </div>
-              <h3 class="item-skills__title">Retouch</h3>
-              <p class="item-skills__text">I strive to make photography surpass reality</p>
-            </article>
-          </div>
-          <div class="skills__column">
-            <article class="skills__item item-skills">
-              <div class="item-skills__icon">
-                <svg class="icon-skills-04">
-                  <use xlink:href="./assets/svg/sprite.svg#skills-04"></use>
-                </svg>
-              </div>
-              <h3 class="item-skills__title">Audio</h3>
-              <p class="item-skills__text">Professional sounds recording for video, advertising, portfolio</p>
-            </article>
+        <div class="skills__container container">
+          <h2 class="skills__title section-title"><span>Skills</span></h2>
+          <div class="skills__row">
+            <div class="skills__column">
+              <article class="skills__item item-skills">
+                <div class="item-skills__icon">
+                  <svg class="icon-skills-01">
+                    <use xlink:href="./assets/svg/sprite.svg#skills-01"></use>
+                  </svg>
+                </div>
+                <h3 class="item-skills__title">Digital photography</h3>
+                <p class="item-skills__text">High-quality photos in the studio and on the nature</p>
+              </article>
+            </div>
+            <div class="skills__column">
+              <article class="skills__item item-skills">
+                <div class="item-skills__icon">
+                  <svg class="icon-skills-02">
+                    <use xlink:href="./assets/svg/sprite.svg#skills-02"></use>
+                  </svg>
+                </div>
+                <h3 class="item-skills__title">Video shooting</h3>
+                <p class="item-skills__text">Capture your moments so that they always stay with you</p>
+              </article>
+            </div>
+            <div class="skills__column">
+              <article class="skills__item item-skills">
+                <div class="item-skills__icon">
+                  <svg class="icon-skills-03">
+                    <use xlink:href="./assets/svg/sprite.svg#skills-03"></use>
+                  </svg>
+                </div>
+                <h3 class="item-skills__title">Retouch</h3>
+                <p class="item-skills__text">I strive to make photography surpass reality</p>
+              </article>
+            </div>
+            <div class="skills__column">
+              <article class="skills__item item-skills">
+                <div class="item-skills__icon">
+                  <svg class="icon-skills-04">
+                    <use xlink:href="./assets/svg/sprite.svg#skills-04"></use>
+                  </svg>
+                </div>
+                <h3 class="item-skills__title">Audio</h3>
+                <p class="item-skills__text">Professional sounds recording for video, advertising, portfolio</p>
+              </article>
+            </div>
           </div>
         </div>
       </section>
       <section id="portfolio" class="main__portfolio portfolio">
-        <h2 class="portfolio__title section-title"><span>Portfolio</span></h2>
-        <div class="portfolio__buttons">
-          <button class="portfolio__button button_dark">Winter</button>
-          <button class="portfolio__button button_dark">Spring</button>
-          <button class="portfolio__button button_dark">Summer</button>
-          <button class="portfolio__button button">Autumn</button>
-        </div>
-        <div class="portfolio__row">
-          <div class="portfolio__column">
-            <div class="portfolio__item item-portfolio ibg">
-              <img src="./assets/img/portfolio/01.jpg" alt="Portfolio image 1">
-            </div>
+        <div class="portfolio__container container">
+          <h2 class="portfolio__title section-title"><span>Portfolio</span></h2>
+          <div class="portfolio__buttons">
+            <button class="portfolio__button button_dark">Winter</button>
+            <button class="portfolio__button button_dark">Spring</button>
+            <button class="portfolio__button button_dark">Summer</button>
+            <button class="portfolio__button button">Autumn</button>
           </div>
-          <div class="portfolio__column">
-            <div class="portfolio__item item-portfolio ibg">
-              <img src="./assets/img/portfolio/02.jpg" alt="Portfolio image 2">
+          <div class="portfolio__row">
+            <div class="portfolio__column">
+              <div class="portfolio__item item-portfolio ibg">
+                <img src="./assets/img/portfolio/01.jpg" alt="Portfolio image 1">
+              </div>
             </div>
-          </div>
-          <div class="portfolio__column">
-            <div class="portfolio__item item-portfolio ibg">
-              <img src="./assets/img/portfolio/03.jpg" alt="Portfolio image 3">
+            <div class="portfolio__column">
+              <div class="portfolio__item item-portfolio ibg">
+                <img src="./assets/img/portfolio/02.jpg" alt="Portfolio image 2">
+              </div>
             </div>
-          </div>
-          <div class="portfolio__column">
-            <div class="portfolio__item item-portfolio ibg">
-              <img src="./assets/img/portfolio/04.jpg" alt="Portfolio image 4">
+            <div class="portfolio__column">
+              <div class="portfolio__item item-portfolio ibg">
+                <img src="./assets/img/portfolio/03.jpg" alt="Portfolio image 3">
+              </div>
             </div>
-          </div>
-          <div class="portfolio__column">
-            <div class="portfolio__item item-portfolio ibg">
-              <img src="./assets/img/portfolio/05.jpg" alt="Portfolio image 5">
+            <div class="portfolio__column">
+              <div class="portfolio__item item-portfolio ibg">
+                <img src="./assets/img/portfolio/04.jpg" alt="Portfolio image 4">
+              </div>
             </div>
-          </div>
-          <div class="portfolio__column">
-            <div class="portfolio__item item-portfolio ibg">
-              <img src="./assets/img/portfolio/06.jpg" alt="Portfolio image 6">
+            <div class="portfolio__column">
+              <div class="portfolio__item item-portfolio ibg">
+                <img src="./assets/img/portfolio/05.jpg" alt="Portfolio image 5">
+              </div>
+            </div>
+            <div class="portfolio__column">
+              <div class="portfolio__item item-portfolio ibg">
+                <img src="./assets/img/portfolio/06.jpg" alt="Portfolio image 6">
+              </div>
             </div>
           </div>
         </div>
       </section>
       <section id="video" class="main__video video">
-        <h2 class="video__title section-title"><span>Video</span></h2>
-        <div class="video__player ibg">
-          <img src="./assets/img/video-bg.jpg" alt="Video background image">
-          <button class="video__button">
-            <svg class="icon-video-play">
-              <use xlink:href="./assets/svg/sprite.svg#video-play"></use>
-            </svg>
-          </button>
+        <div class="video__container container">
+          <h2 class="video__title section-title"><span>Video</span></h2>
+          <div class="video__player ibg">
+            <img src="./assets/img/video-bg.jpg" alt="Video background image">
+            <button class="video__button">
+              <svg class="icon-video-play">
+                <use xlink:href="./assets/svg/sprite.svg#video-play"></use>
+              </svg>
+            </button>
+          </div>
         </div>
       </section>
       <section id="price" class="main__price price">
-        <h2 class="price__title section-title"><span>Price</span></h2>
-        <div class="price__row">
-          <div class="price__column">
-            <article class="price__item item-price">
-              <h3 class="item-price__title">Standard</h3>
-              <span class="item-price__cost">500 $</span>
-              <ul class="item-price__list">
-                <li>One location</li>
-                <li>120 photos in color</li>
-                <li>12 photos in retouch</li>
-                <li>Readiness 2-3 weeks</li>
-                <li>Make up, visage</li>
-              </ul>
-              <button class="item-price__button button">Order shooting</button>
-            </article>
-          </div>
-          <div class="price__column">
-            <article class="price__item item-price">
-              <h3 class="item-price__title">Premium</h3>
-              <span class="item-price__cost">700 $</span>
-              <ul class="item-price__list">
-                <li>One or two locations</li>
-                <li>200 photos in color</li>
-                <li>20 photos in retouch</li>
-                <li>Readiness 1-2 weeks</li>
-                <li>Make up, visage</li>
-              </ul>
-              <button class="item-price__button button">Order shooting</button>
-            </article>
-          </div>
-          <div class="price__column">
-            <article class="price__item item-price">
-              <h3 class="item-price__title">Gold</h3>
-              <span class="item-price__cost">1000 $</span>
-              <ul class="item-price__list">
-                <li>Three locations or more</li>
-                <li>300 photos in color</li>
-                <li>50 photos in retouch</li>
-                <li>Readiness 1 week</li>
-                <li>Make up, visage, hairstyle</li>
-              </ul>
-              <button class="item-price__button button">Order shooting</button>
-            </article>
+        <div class="price__container container">
+          <h2 class="price__title section-title"><span>Price</span></h2>
+          <div class="price__row">
+            <div class="price__column">
+              <article class="price__item item-price">
+                <h3 class="item-price__title">Standard</h3>
+                <span class="item-price__cost">500 $</span>
+                <ul class="item-price__list">
+                  <li>One location</li>
+                  <li>120 photos in color</li>
+                  <li>12 photos in retouch</li>
+                  <li>Readiness 2-3 weeks</li>
+                  <li>Make up, visage</li>
+                </ul>
+                <button class="item-price__button button">Order shooting</button>
+              </article>
+            </div>
+            <div class="price__column">
+              <article class="price__item item-price">
+                <h3 class="item-price__title">Premium</h3>
+                <span class="item-price__cost">700 $</span>
+                <ul class="item-price__list">
+                  <li>One or two locations</li>
+                  <li>200 photos in color</li>
+                  <li>20 photos in retouch</li>
+                  <li>Readiness 1-2 weeks</li>
+                  <li>Make up, visage</li>
+                </ul>
+                <button class="item-price__button button">Order shooting</button>
+              </article>
+            </div>
+            <div class="price__column">
+              <article class="price__item item-price">
+                <h3 class="item-price__title">Gold</h3>
+                <span class="item-price__cost">1000 $</span>
+                <ul class="item-price__list">
+                  <li>Three locations or more</li>
+                  <li>300 photos in color</li>
+                  <li>50 photos in retouch</li>
+                  <li>Readiness 1 week</li>
+                  <li>Make up, visage, hairstyle</li>
+                </ul>
+                <button class="item-price__button button">Order shooting</button>
+              </article>
+            </div>
           </div>
         </div>
       </section>
       <section id="contacts" class="main__contacts contacts">
-        <div class="contacts__content">
-          <h2 class="contacts__title">Contact me</h2>
-          <form action="#" class="contacts__form form-contacts">
-            <input required type="email" name="form[]" placeholder="E-mail" class="form-contacts__input">
-            <input type="tel" name="form[]" placeholder="Phone" class="form-contacts__input">
-            <textarea required name="form[]" placeholder="Message" class="form-contacts__textarea"></textarea>
-            <button type="submit" class="form-contacts__button button">Send message</button>
-          </form>
+        <div class="contacts__container container">
+          <div class="contacts__content">
+            <h2 class="contacts__title">Contact me</h2>
+            <form action="#" class="contacts__form form-contacts">
+              <input required type="email" name="form[]" placeholder="E-mail" class="form-contacts__input">
+              <input type="tel" name="form[]" placeholder="Phone" class="form-contacts__input">
+              <textarea required name="form[]" placeholder="Message" class="form-contacts__textarea"></textarea>
+              <button type="submit" class="form-contacts__button button">Send message</button>
+            </form>
+          </div>
         </div>
       </section>
-    </div>
-  </main>
-  <footer class="footer">
-    <div class="footer__container container">
-      <div class="footer__data">
-        <span>@</span>
-        <time datetime="2022-01-17">2022</time>
-        <a href="https://github.com/Motya22" class="footer__link">github</a>
+    </main>
+    <footer class="footer">
+      <div class="footer__container container">
+        <div class="footer__data">
+          <span>@</span>
+          <time datetime="2022-01-17">2022</time>
+          <a href="https://github.com/Motya22" class="footer__link">github</a>
+        </div>
+        <h3 class="footer__title">
+          <a href="https://rs.school/js-stage0/">Rolling Scopes School</a>
+        </h3>
+        <ul class="footer__social-list social-list">
+          <li class="social-list__item">
+            <a href="#" class="social-list__link">
+              <svg class="icon-social-01">
+                <use xlink:href="./assets/svg/sprite.svg#social-01"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-list__item">
+            <a href="#" class="social-list__link">
+              <svg class="icon-social-02">
+                <use xlink:href="./assets/svg/sprite.svg#social-02"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-list__item">
+            <a href="#" class="social-list__link">
+              <svg class="icon-social-03">
+                <use xlink:href="./assets/svg/sprite.svg#social-03"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-list__item">
+            <a href="#" class="social-list__link">
+              <svg class="icon-social-04">
+                <use xlink:href="./assets/svg/sprite.svg#social-04"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
       </div>
-      <h3 class="footer__title">
-        <a href="https://rs.school/js-stage0/">Rolling Scopes School</a>
-      </h3>
-      <ul class="footer__social-list social-list">
-        <li class="social-list__item">
-          <a href="#" class="social-list__link">
-            <svg class="icon-social-01">
-              <use xlink:href="./assets/svg/sprite.svg#social-01"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="social-list__item">
-          <a href="#" class="social-list__link">
-            <svg class="icon-social-02">
-              <use xlink:href="./assets/svg/sprite.svg#social-02"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="social-list__item">
-          <a href="#" class="social-list__link">
-            <svg class="icon-social-03">
-              <use xlink:href="./assets/svg/sprite.svg#social-03"></use>
-            </svg>
-          </a>
-        </li>
-        <li class="social-list__item">
-          <a href="#" class="social-list__link">
-            <svg class="icon-social-04">
-              <use xlink:href="./assets/svg/sprite.svg#social-04"></use>
-            </svg>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <script src="./index.js"></script>
 </body>
