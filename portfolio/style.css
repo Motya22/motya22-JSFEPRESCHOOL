@@ -9,7 +9,7 @@
   --font2: 40px;
   --font3: 20px;
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   :root {
     --font1: 32px;
     --font2: 32px;
@@ -80,7 +80,7 @@ input, textarea, button {
   margin: 0 auto;
   padding: 0 20px;
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   .container {
     padding: 0 60px;
   }
@@ -159,6 +159,11 @@ input, textarea, button {
 }
 .section-title span::after {
   left: calc(100% + 20px);
+}
+@media (max-width: 768px) {
+  .section-title {
+    max-width: 80%;
+  } 
 }
 /* HEADER------------------------------------------------------------------------*/
 .header {
@@ -272,7 +277,7 @@ input, textarea, button {
 .burger__line:nth-child(2) {
   margin: 10px auto;
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   body.lock {
     overflow: hidden;
   }
@@ -290,6 +295,7 @@ input, textarea, button {
     right: -84%;
     transition: 0.5s;
     overflow: auto;
+    z-index: 1;
   }
   .menu::before {
     content: "";
@@ -328,6 +334,9 @@ input, textarea, button {
   }
 }
 @media (max-width: 619px) {
+  .header {
+    background-position: center 0;
+  }
   .menu {
     width: 100%;
     padding: 134px 127px;
@@ -382,7 +391,7 @@ input, textarea, button {
 }
 .hero__button {
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   .hero {
     padding: 78px 0 152px;
     background-position: left -90px;
@@ -400,6 +409,11 @@ input, textarea, button {
   .hero__text {
     line-height: calc(24 / 20 * 100%);
     margin: 0 0 60px 0;
+  }
+}
+@media (max-width: 619px) {
+  .hero {
+    background-position: center -90px;
   }
 }
 /* SKILLS------------------------------------------------------------------------*/
@@ -452,6 +466,16 @@ input, textarea, button {
   line-height: calc(36 / 18 * 100%);
 }
 @media (max-width: 1023px) {
+  .skills__row {
+    justify-content: center;
+    margin-bottom: -36px;
+  }
+  .skills__column {
+    flex: 0 1 calc(100% / 3);
+    padding-bottom: 36px;
+  }
+}
+@media (max-width: 768px) {
   .skills {
     padding: 80px 0 0;
   }
@@ -459,13 +483,11 @@ input, textarea, button {
     margin: 0 auto 36px;
   }
   .skills__row {
-    margin: 0 -22px;
-    margin-bottom: -36px;
+    margin: 0 -22px -36px;
   }
   .skills__column {
     flex: 0 1 50%;
-    padding: 0 22px;
-    margin-bottom: 36px;
+    padding: 0 22px 36px;
   }
   .item-skills {
     padding: 0 10px 40px;
@@ -475,6 +497,11 @@ input, textarea, button {
   }
   .item-skills__text {
     line-height: calc(22 / 18 * 100%);
+  }
+}
+@media (max-width: 425px) {
+  .skills__column {
+    flex: 1 1 100%;
   }
 }
 /* PORTFOLIO--------------------------------------------------------------------*/
@@ -510,14 +537,19 @@ input, textarea, button {
   padding: 0 0 125%;
 }
 @media (max-width: 1023px) {
+  .portfolio__buttons {
+    flex-wrap: wrap;
+  }
+  .portfolio__column {
+    flex: 0 1 calc((100% - 25px) / 2);
+  }
+}
+@media (max-width: 768px) {
   .portfolio {
     padding: 80px 0 0;
   }
   .portfolio__title {
     margin: 0 auto 50px !important; 
-  }
-  .portfolio__buttons {
-    flex-wrap: wrap;
   }
   .portfolio__row {
     justify-content: center;
@@ -557,7 +589,7 @@ input, textarea, button {
 .icon-video-play:hover {
   fill: var(--colorGold);
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   .video {
     padding: 80px 0 0;
   }
@@ -567,6 +599,15 @@ input, textarea, button {
   .video__player {
     margin: 0 -60px;
     padding: 0 0 64%;
+  }
+  .video__button {
+    height: 75px;
+    width: 75px;
+  }
+}
+@media (max-width: 767px) {
+  .video__player {
+    margin: 0 -20px;
   }
 }
 /* PRICE------------------------------------------------------------------------*/
@@ -617,6 +658,12 @@ input, textarea, button {
 .item-price__button {
 }
 @media (max-width: 1023px) {
+  .price__row {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 768px) {
   .price {
     padding: 80px 0;
   }
@@ -624,9 +671,6 @@ input, textarea, button {
     margin: 0 auto 50px;
   }
   .price__row {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
     gap: 50px;
   }
   .price__column {
@@ -687,7 +731,7 @@ input:-webkit-autofill:active {
 }
 .form-contacts__button {
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   .contacts {
     padding: 60px 0 111px;
   }
@@ -765,7 +809,7 @@ input:-webkit-autofill:active {
 }
 .icon-social-04 {
 }
-@media (max-width: 1023px) {
+@media (max-width: 768px) {
   .footer__container {
     min-height: 190px;
     flex-direction: column;
