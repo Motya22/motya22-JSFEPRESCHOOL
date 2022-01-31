@@ -126,6 +126,10 @@ input, textarea, button {
   background-color: transparent;
   border: 2px solid var(--colorGold);
 }
+.button_dark.active {
+  color: var(--colorBg-dark);
+  background-color: var(--colorGold);
+}
 .button_dark:hover {
   color: var(--colorWhite);
 }
