@@ -37,8 +37,16 @@
           </ul>
         </nav>
         <div class="header__language language">
-          <span class="language__item active">en</span> / <span class="language__item">ru</span>
+          <span class="language__item active" data-language="en">en</span> / <span class="language__item" data-language="ru">ru</span>
         </div>
+        <span class="header__theme-icon">
+          <svg class="icon-theme icon-sun">
+            <use xlink:href="./assets/svg/sprite.svg#sun"></use>
+          </svg>
+          <svg class="icon-theme icon-moon">
+            <use xlink:href="./assets/svg/sprite.svg#moon"></use>
+          </svg>
+        </span>
         <div class="header__burger burger">
           <span class="burger__line"></span>
           <span class="burger__line"></span>
@@ -217,9 +225,9 @@
           <div class="contacts__content">
             <h2 class="contacts__title" data-i18n="contact-me">Contact me</h2>
             <form action="#" class="contacts__form form-contacts">
-              <input required type="email" name="form[]" placeholder="E-mail" class="form-contacts__input">
-              <input type="tel" name="form[]" placeholder="Phone" class="form-contacts__input">
-              <textarea required name="form[]" placeholder="Message" class="form-contacts__textarea"></textarea>
+              <input required type="email" name="form[]" placeholder="E-mail" class="form-contacts__input" data-i18n="email">
+              <input type="tel" name="form[]" placeholder="Phone" class="form-contacts__input" data-i18n="phone">
+              <textarea required name="form[]" placeholder="Message" class="form-contacts__textarea" data-i18n="message"></textarea>
               <button type="submit" class="form-contacts__button button" data-i18n="send-message">Send message</button>
             </form>
           </div>

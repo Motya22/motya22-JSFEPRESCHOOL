@@ -78,7 +78,7 @@ const languageButtonsWrapper = document.querySelector('.language');
 
 function changeLanguage(e) {
   if (e.target.classList.contains('language__item')) {
-    getTranslate(e.target.textContent);
+    getTranslate(e.target.dataset.language);
   }
 }
 
@@ -90,3 +90,11 @@ function changeLanguageButtonsClassActive(e) {
 
 languageButtonsWrapper.addEventListener('click', changeLanguage);
 languageButtonsWrapper.addEventListener('click', changeLanguageButtonsClassActive);
+
+const themeIcon = document.querySelector('.header__theme-icon');
+
+function toggleTheme() {
+  document.documentElement.classList.toggle('light-theme');
+}
+
+themeIcon.addEventListener('click', toggleTheme);
