@@ -1,6 +1,6 @@
 import i18Obj from './translate.js';
 
-console.log('1. +25\n2. +25\n3. +0\n4. +0\n5. +0');
+// MENU-BURGER
 const burger = document.querySelector('.burger');
 const menu = document.querySelector('.menu');
 const navigationList = document.querySelector('.menu__list');
@@ -22,6 +22,7 @@ function closeMenu(e) {
 burger.addEventListener('click', toggleMenu);
 navigationList.addEventListener('click', closeMenu);
 
+// CHANGE IMAGES
 const portfolioButtonsWrapper = document.querySelector('.portfolio__buttons');
 const portfolioImages = document.querySelectorAll('.portfolio__image');
 const seasons = ['winter', 'spring', 'summer', 'autumn'];
@@ -60,6 +61,7 @@ portfolioButtonsWrapper.addEventListener('click', changeImage);
 portfolioButtonsWrapper.addEventListener('click', changePortfolioButtonsClassActive);
 preloadImages();
 
+// LANGUAGE
 function getTranslate(language) {
   const translateElements = document.querySelectorAll('[data-i18n]');
 
@@ -78,7 +80,13 @@ const languageButtonsWrapper = document.querySelector('.language');
 
 function changeLanguage(e) {
   if (e.target.classList.contains('language__item')) {
-    getTranslate(e.target.textContent);
+    getTranslate(e.target.dataset.language);
+
+    if (language === 'en') {
+      language = 'ru';
+    } else {
+      language = 'en';
+    }
   }
 }
 
@@ -90,3 +98,76 @@ function changeLanguageButtonsClassActive(e) {
 
 languageButtonsWrapper.addEventListener('click', changeLanguage);
 languageButtonsWrapper.addEventListener('click', changeLanguageButtonsClassActive);
+
+// THEME
+const themeIcon = document.querySelector('.header__theme-icon');
+
+function toggleTheme() {
+  document.documentElement.classList.toggle('light-theme');
+
+  if (theme === 'light') {
+    theme = 'dark';
+  } else {
+    theme = 'light';
+  }
+}
+
+themeIcon.addEventListener('click', toggleTheme);
+
+// localStorage
+let language = 'en';
+let theme = 'light';
+
+function setLocalStorage() {
+  localStorage.setItem('language', language);
+  localStorage.setItem('theme', theme);
+}
+
+function getLocalStorage() {
+  if (localStorage.getItem('language')) {
+    language = localStorage.getItem('language');
+
+    getTranslate(language);
+
+    const languageItems = document.querySelectorAll('.language__item');
+    languageItems.forEach((languageItem) => languageItem.classList.remove('active'));
+    document.querySelector(`[data-language=${language}]`).classList.add('active');
+  }
+
+  if (localStorage.getItem('theme')) {
+    theme = localStorage.getItem('theme');
+
+    if (theme === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  }
+}
+
+window.addEventListener('beforeunload', setLocalStorage);
+window.addEventListener('load', getLocalStorage);
+
+// BUTTONS EFFECTS
+function addScaleEffect(e) {
+  if (e.target.classList.contains('portfolio__button')) {
+    const x = e.clientX;
+    const y = e.clientY;
+
+    const buttonCoordsInWindow = e.target.getBoundingClientRect();
+    const buttonTop = buttonCoordsInWindow.y;
+    const buttonLeft = buttonCoordsInWindow.x;
+
+    const xInside = x - buttonLeft;
+    const yInside = y - buttonTop;
+
+    const circle = document.createElement('span');
+    circle.classList.add('circle');
+    circle.style.top = yInside + 'px';
+    circle.style.left = xInside + 'px';
+
+    e.target.appendChild(circle);
+
+    setTimeout(() => circle.remove(), 50000);
+  }
+}
+
+portfolioButtonsWrapper.addEventListener('click', addScaleEffect);
