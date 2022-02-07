@@ -145,3 +145,29 @@ function getLocalStorage() {
 
 window.addEventListener('beforeunload', setLocalStorage);
 window.addEventListener('load', getLocalStorage);
+
+// BUTTONS EFFECTS
+function addScaleEffect(e) {
+  if (e.target.classList.contains('portfolio__button')) {
+    const x = e.clientX;
+    const y = e.clientY;
+
+    const buttonCoordsInWindow = e.target.getBoundingClientRect();
+    const buttonTop = buttonCoordsInWindow.y;
+    const buttonLeft = buttonCoordsInWindow.x;
+
+    const xInside = x - buttonLeft;
+    const yInside = y - buttonTop;
+
+    const circle = document.createElement('span');
+    circle.classList.add('circle');
+    circle.style.top = yInside + 'px';
+    circle.style.left = xInside + 'px';
+
+    e.target.appendChild(circle);
+
+    setTimeout(() => circle.remove(), 50000);
+  }
+}
+
+portfolioButtonsWrapper.addEventListener('click', addScaleEffect);
