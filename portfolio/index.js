@@ -32,6 +32,8 @@ function changeImage(e) {
     const season = e.target.dataset.season;
     portfolioImages.forEach((image, index) => image.src = `./assets/img/portfolio/${season}/${index + 1}.jpg`);
   }
+
+  changeClassActive(e, 'portfolio__button');
 }
 
 function preloadImages() {
@@ -51,14 +53,7 @@ function changeClassActive(e, className) {
   e.target.classList.add('active');
 }
 
-function changePortfolioButtonsClassActive(e) {
-  if (e.target.classList.contains('portfolio__button')) {
-    changeClassActive(e, 'portfolio__button');
-  }
-}
-
 portfolioButtonsWrapper.addEventListener('click', changeImage);
-portfolioButtonsWrapper.addEventListener('click', changePortfolioButtonsClassActive);
 preloadImages();
 
 // LANGUAGE
@@ -82,6 +77,8 @@ function changeLanguage(e) {
   if (e.target.classList.contains('language__item')) {
     getTranslate(e.target.dataset.language);
 
+    changeClassActive(e, 'language__item');
+
     if (language === 'en') {
       language = 'ru';
     } else {
@@ -90,14 +87,7 @@ function changeLanguage(e) {
   }
 }
 
-function changeLanguageButtonsClassActive(e) {
-  if (e.target.classList.contains('language__item')) {
-    changeClassActive(e, 'language__item');
-  }
-}
-
 languageButtonsWrapper.addEventListener('click', changeLanguage);
-languageButtonsWrapper.addEventListener('click', changeLanguageButtonsClassActive);
 
 // THEME
 const themeIcon = document.querySelector('.header__theme-icon');
