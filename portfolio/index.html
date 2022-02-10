@@ -161,8 +161,31 @@
       <section id="video" class="main__video video">
         <div class="video__container container">
           <h2 class="video__title section-title"><span data-i18n="video">Video</span></h2>
-          <div class="video__player ibg">
-            <img src="./assets/img/video-bg.jpg" alt="Video background image">
+          <div class="video__player player-video ibg">
+            <!-- <img src="./assets/img/video-bg.jpg" alt="Video background image"> -->
+            <video src="./assets/video/video.mp4" poster="./assets/img/video-bg.jpg" class="player-video__window">
+              Sorry, your browser doesn't support embedded videos.
+            </video>
+            <div class="player-video__controls controls-player-video">
+              <button class="controls-player-video__play">
+                <svg class="icon-play">
+                  <use xlink:href="./assets/svg/sprite.svg#play"></use>
+                </svg>
+                <svg class="icon-pause">
+                  <use xlink:href="./assets/svg/sprite.svg#pause"></use>
+                </svg>
+              </button>
+              <input type="range" name="progress" value="0" min="0" max="100" step="1" class="controls-player-video__progress">
+              <button class="controls-player-video__sound">
+                <svg class="icon-mute">
+                  <use xlink:href="./assets/svg/sprite.svg#volume"></use>
+                </svg>
+                <svg class="icon-unmute">
+                  <use xlink:href="./assets/svg/sprite.svg#mute"></use>
+                </svg>
+              </button>
+              <input type="range" name="volume" value="10" min="0" max="100" step="1" class="controls-player-video__volume">
+            </div>
             <button class="video__button">
               <svg class="icon-video-play">
                 <use xlink:href="./assets/svg/sprite.svg#video-play"></use>
