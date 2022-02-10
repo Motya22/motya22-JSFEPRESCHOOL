@@ -1,4 +1,5 @@
 import i18Obj from './translate.js';
+import video from './video.js';
 
 // MENU-BURGER
 const burger = document.querySelector('.burger');
@@ -156,8 +157,10 @@ function addScaleEffect(e) {
 
     e.target.appendChild(circle);
 
-    setTimeout(() => circle.remove(), 50000);
+    setTimeout(() => circle.remove(), 500);
   }
 }
 
 portfolioButtonsWrapper.addEventListener('click', addScaleEffect);
+
+video();
