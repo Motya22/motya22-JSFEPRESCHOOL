@@ -8,7 +8,48 @@
   <title>Movie-App</title>
 </head>
 <body>
-  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum porro consectetur, culpa, consequatur nulla laudantium in repudiandae perspiciatis optio nemo maxime amet eveniet magni, ipsam nisi iste sapiente quam dolores?</p>
+  <div class="wrapper">
+    <header class="header">
+      <div class="header__container container">
+        <h1 class="header__title">Movie App</h1>
+        <form action="#" class="header__form form-header">
+          <input type="search" name="search" placeholder="Search" autocomplete="off" class="form-header__input">
+        </form>
+      </div>
+    </header>
+    <main class="main">
+      <div class="main__movies movies">
+        <div class="movies__container container">
+          <div class="movies__row">
+            <div class="movies__column">
+              <article class="movies__card card-movies">
+                <div class="card-movies__poster ibg">
+                  <img src="https://image.tmdb.org/t/p/w1280/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Movie poster">
+                </div>
+                <div class="card-movies__info">
+                  <h2 class="card-movies__title">Lorem ipsum dolor sit.</h2>
+                  <div class="card-movies__rating">
+                    <span>8.4</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer__container container">
+        <div class="footer__body">
+          <time datetime="2022-02-13" class="footer__date">@ 2022</time>
+          <a href="https://github.com/Motya22" target="_blank" class="footer__link footer__link_github">Motya22</a>
+        </div>
+        <a href="https://rs.school/js/" target="_blank" class="footer__link footer__link_course">
+          <img src="assets/svg/rs_school_js.svg" alt="RSSchool JS Course">
+        </a>
+      </div>
+    </footer>
+  </div>
   
   <script type="module" src="./js/index.js"></script>
 </body>
