@@ -1,6 +1,7 @@
 import MovieApi from './api/moviesApi/provider.js';
+import search from './search.js';
 
-const moviesContainer = document.querySelector('.movies__row');
+export const moviesContainer = document.querySelector('.movies__row');
 
 const getClassByRating = (rating) => {
   if (rating >= 8) {
@@ -18,13 +19,7 @@ const getMovies = async () => {
   renderMovies(movies);
 };
 
-const searchMovies = async () => {
-  const movies = await MovieApi.searchMovies();
-  // console.log(movies);
-};
-
 getMovies();
-// searchMovies();
 
 const createMovie = ({ imgPath, title, description, rating }) => {
   const movieColumn = document.createElement('div');
@@ -37,7 +32,7 @@ const createMovie = ({ imgPath, title, description, rating }) => {
   movieImgBlock.classList.add('card-movies__poster', 'ibg');
 
   const movieImg = document.createElement('img');
-  movieImg.src = `https://image.tmdb.org/t/p/w1280${imgPath}`;
+  movieImg.src = imgPath ? `https://image.tmdb.org/t/p/w1280${imgPath}` : 'https://image.tmdb.org/t/p/w1280/wwemzKWzjKYJFfCeiB57q3r4Bcm.png';
   movieImg.alt = 'Movie poster';
 
   const movieInfo = document.createElement('div');
@@ -81,9 +76,11 @@ const createMovie = ({ imgPath, title, description, rating }) => {
   return movieColumn;
 };
 
-const renderMovies = (movies) => {
+export const renderMovies = (movies) => {
   movies.map((movie) => {
     const movieItem = createMovie(movie);
     moviesContainer.append(movieItem);
   });
 };
+
+search();
