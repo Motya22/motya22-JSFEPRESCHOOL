@@ -73,9 +73,96 @@ body {
 /*MAIN---------------------------------------------------------------------------*/
 .main {
   flex: 1 1 auto;
+}
+.main__game {
+}
+/*GAME---------------------------------------------------------------------------*/
+.game {
+  padding: 50px 0;
+}
+.game__container {
+}
+.game__container h1 {
+  font-size: 32px;
+  text-align: center;
+  margin: 0 0 10px;
+}
+.game__score {
+  padding: 0 13px;
+  background-color: #96ceb4;
+  border-radius: 50%;
+}
+.game__board {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.game__row {
   display: flex;
-  justify-content: center;
-  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.game__column {
+  flex: 0 1 calc((100% - (3 * 15px)) / 4);
+}
+.game__item {
+}
+.item-game {
+  padding: 0 0 100%;
+  position: relative;
+  overflow: hidden;
+}
+.item-game__hole,
+.item-game__mole {
+  position: absolute;
+  width: 100%;
+  left: 0;
+}
+.item-game__hole {
+  padding: 0 0 32%;
+  bottom: 0;
+  z-index: 1;
+}
+.item-game__mole {
+  padding: 0 0 120%;
+  top: 100%;
+  transition:all 0.3s ease;
+}
+.item-game__mole.active {
+  top: 0;
+}
+.hole1 {
+}
+.hole2 {
+}
+.hole3 {
+}
+.hole4 {
+}
+.hole5 {
+}
+.hole6 {
+}
+@media (max-width: 767px) {
+  .game__container h1 {
+    font-size: 24px;
+  }
+  .game__board {
+    max-width: 450px;
+  }
+  .game__row {
+    justify-content: center;
+  }
+  .game__column {
+    flex: 0 1 calc((100% - (2 * 15px)) / 3);
+  }
+}
+@media (max-width: 375px) {
+  .game__board {
+    max-width: 215px;
+  }
+  .game__column {
+    flex: 0 1 calc((100% - 15px) / 2);
+  }
 }
 /*FOOTER-------------------------------------------------------------------------*/
 .footer {
