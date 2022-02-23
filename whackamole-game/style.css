@@ -34,16 +34,17 @@ h6 {
   font-size: inherit;
 }
 
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
 html,
 body {
   height: 100%;
   line-height: 1;
   font-family: 'Permanent Marker', cursive;
   background-color: #ff6f69;
-  /* HEX: #96ceb4 */
-  /* HEX: #ffeead */
-  /* HEX: #ffcc5c */
-  /* HEX: #ff6f69 */
 }
 /*WRAPPER------------------------------------------------------------------------*/
 .wrapper {
@@ -92,6 +93,30 @@ body {
   background-color: #96ceb4;
   border-radius: 50%;
 }
+.button {
+  min-height: 33px;
+  min-width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease 0s;
+}
+.game__button {
+  margin: 0 auto 5px;
+}
+.button-start {
+  background-color: #96ceb4;
+}
+.button-start:hover {
+  background-color:#ffeead;
+}
+.button-start.active {
+  pointer-events: none;
+  cursor: default;
+}
 .game__board {
   max-width: 800px;
   margin: 0 auto;
@@ -130,19 +155,10 @@ body {
 .item-game__mole.active {
   top: 0;
 }
-.hole1 {
-}
-.hole2 {
-}
-.hole3 {
-}
-.hole4 {
-}
-.hole5 {
-}
-.hole6 {
-}
 @media (max-width: 767px) {
+  .game {
+    padding: 30px 0;
+  }
   .game__container h1 {
     font-size: 24px;
   }
@@ -157,6 +173,9 @@ body {
   }
 }
 @media (max-width: 375px) {
+  .game {
+    padding: 20px 0;
+  }
   .game__board {
     max-width: 215px;
   }
