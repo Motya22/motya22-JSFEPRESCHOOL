@@ -19,12 +19,17 @@ const search = () => {
     const searchText = searchField.value;
 
     if (searchText.trim()) {
-      const movies = await searchMovies(searchText);
+      try {
+        const movies = await searchMovies(searchText);
 
-      if (movies.length) {
-        moviesContainer.innerHTML = '';
-        renderMovies(movies);
-        searchField.value = '';
+        if (movies.length) {
+          moviesContainer.innerHTML = '';
+          renderMovies(movies);
+        } else {
+          moviesContainer.innerHTML = '<div style="margin: 0 auto;">Nothing was found for your query.</div>';
+        }
+      } catch (error) {
+        moviesContainer.innerHTML = `<div style="margin: 0 auto;">${error.status_message}</div>`;
       }
     }
   };
